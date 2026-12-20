@@ -1,0 +1,42 @@
+:root {
+  /* Palette — Reframe Reality */
+  --bg-void: #04040a;
+  --bg-deep: #070712;
+  --bg-midnight: #0c0e22;
+  --bg-surface: rgba(14, 15, 30, 0.62);
+  --bg-glass: rgba(255, 255, 255, 0.045);
+  --bg-glass-strong: rgba(12, 13, 28, 0.78);
+
+  --ted-red: #e62b1e;
+  --ted-red-glow: rgba(230, 43, 30, 0.42);
+  --electric-violet: #8b5cf6;
+  --violet-deep: #5b21b6;
+  --violet-glow: rgba(139, 92, 246, 0.36);
+  --midnight-blue: #1d4ed8;
+  --cyan-edge: #38bdf8;
+  --blue-glow: rgba(29, 78, 216, 0.36);
+
+  --text-primary: #f8f9fc;
+  --text-secondary: rgba(226, 232, 240, 0.76);
+  --text-muted: rgba(148, 163, 184, 0.78);
+  --border-glass: rgba(255, 255, 255, 0.11);
+  --border-strong: rgba(255, 255, 255, 0.22);
+
+  /* Typography */
+  --font-display: 'Syne', 'Space Grotesk', system-ui, sans-serif;
+  --font-heading: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Radii & Spacing */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Z-index layers */
+  --z-bg: 0;
+  --z-content: 10;
+  --z-nav: 40;
+  --z-modal: 80;
+  --z-intro: 100;
+}
